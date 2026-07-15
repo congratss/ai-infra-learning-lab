@@ -1,0 +1,2 @@
+# Week 1 lock file. PyYAML currently has no transitive Python dependencies.
+PyYAML==6.0.2
