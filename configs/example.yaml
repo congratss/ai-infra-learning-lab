@@ -1,0 +1,4 @@
+experiment:
+  name: week-01-reproducible-run
+  seed: 42
+  values: [1, 2, 3, 4, 5]
